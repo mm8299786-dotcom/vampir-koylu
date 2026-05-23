@@ -5,7 +5,7 @@
   "license": "MIT",
   "main": "index.js",
   "scripts": {
-    "start": "nodem index.js"
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "Ives van Hoorne",
